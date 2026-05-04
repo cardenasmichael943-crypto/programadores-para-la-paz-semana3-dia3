@@ -1,47 +1,50 @@
 Conceptos básicos de while – Semana 3 Día 3
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Michael Steven Cardenas Ricaurte 
+Fecha: 4 de mayo del 2026 
+Nombre de la rama: michael_cardenas
 
 Responde con tus propias palabras.
 
 1. ¿Qué significa repetir instrucciones en programación?
 
-Respuesta:
+Respuesta: significa que una tarea o una accion se repita varias veces de forma automatica
 
 2. ¿Qué es un ciclo while?
 
-Respuesta:
+Respuesta: El ciclo while es una estructura que permite repetir instrucciones mientras esa condición se cumpla 
 
 3. ¿Qué significa la condición dentro de un while?
 
-Respuesta:
+Respuesta: La condicion dentro de un while es lo que permite controlar hasta que punto repetir las instrucciones y cuando debe detenerse 
 
 4. ¿Por qué es importante cambiar una variable dentro del while?
 
-Respuesta:
+Respuesta: Porque sino se cambia una variable dentro del while hara que el ciclo nunca se detenga y se vuelva infinito por eso es importante 
+cambiarla para que el programa se ejecute correctamente.
 
 5. ¿Qué es un ciclo infinito?
 
-Respuesta:
+Respuesta: Un ciclo infinito es cuando un programa siempre va a repitir una accion y nunca se va a detener 
 
 6. ¿Qué hace el comando npm run practicar?
 
-Respuesta:
+Respuesta: ejecuta el programa ciclo-while.js 
 
 7. ¿Dónde está definido el comando practicar?
 
-Respuesta:
+Respuesta: esta definido en un package.json 
 
 8. ¿Qué diferencia hay entre node archivo.js y npm run practicar?
 
-Respuesta:
+Respuesta: la diferencia es en como lo ejecutamos ya que el node archivo.js lo hace directamente desde JavaScript y el npm rum practicar lo ejecuta 
+desde un package.json 
 
 9. ¿Cómo puede servir un while para revisar varias fuentes de información?
 
-Respuesta:
+Respuesta:ayuda a revisar varias fuentes de una forma ordenada y automatica 
 
 10. ¿Cómo puede relacionarse un ciclo con el seguimiento de propuestas comunitarias?
 
-Respuesta:
+Respuesta:  un ciclo ayuda a dar seguimiento constante, revisando y mejorando una propuesta paso a paso hasta que la propuesta este completa y aprobada
+
